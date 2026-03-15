@@ -1,0 +1,35 @@
+# Git ignore for Text Summarization project
+
+# Large binary files
+*.docx
+*.rar
+*.zip
+
+# Dataset (large CSV)
+SOURCE CODE/Dataset/
+
+# Temp files
+~$*
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
